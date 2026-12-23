@@ -1,0 +1,10 @@
+node_modules/
+build/
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.joblib
+users.json
+.env
+.DS_Store
