@@ -1,5 +1,7 @@
 # Disease prediction app
 
+[![tests](https://github.com/iamsudaiskhan/Disease-Prediction-Web-Application/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsudaiskhan/Disease-Prediction-Web-Application/actions/workflows/tests.yml)
+
 A React app that asks ten yes/no questions about symptoms and shows the three most likely conditions out of ten. A Flask API runs a scikit-learn model behind a login.
 
 **This is a class project, not medical advice.**
